@@ -1,0 +1,20 @@
+{% extends "productos/base.html" %}
+
+{% block title %}Bienvenido{% endblock %}
+
+{% block content %}
+<div class="jumbotron text-center p-5 bg-light rounded shadow-sm">
+    <h1 class="display-4">¡Bienvenido a Mi Tienda!</h1>
+    <p class="lead">Explora nuestros productos y encuentra lo que necesitas.</p>
+
+    <div class="d-flex justify-content-center gap-3 mt-4">
+        <a class="btn btn-primary btn-lg" href="{% url 'lista_productos' %}" role="button">
+            Ver Productos
+        </a>
+
+        <a class="btn btn-success btn-lg" href="{% url 'registrar_producto' %}">
+            Agregar Producto
+        </a>
+    </div>
+</div>
+{% endblock %}

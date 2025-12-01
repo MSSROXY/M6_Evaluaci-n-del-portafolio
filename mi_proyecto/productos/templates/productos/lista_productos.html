@@ -1,0 +1,29 @@
+{% extends "productos/base.html" %}
+
+{% block title %}Lista de Productos{% endblock %}
+
+{% block content %}
+<h1 class="mb-4 text-center">Productos Disponibles</h1>
+
+{% if productos %}
+<div class="row row-cols-1 row-cols-md-3 g-4">
+    {% for producto in productos %}
+    <div class="col">
+        <div class="card h-100 shadow-sm">
+            <div class="card-body">
+                <h5 class="card-title">{{ producto.nombre }}</h5>
+                <p class="card-text">{{ producto.descripcion|truncatewords:20 }}</p>
+            </div>
+            <div class="card-footer">
+                <strong>Precio:</strong> ${{ producto.precio }}
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="alert alert-warning text-center" role="alert">
+    No hay productos disponibles.
+</div>
+{% endif %}
+{% endblock %}
