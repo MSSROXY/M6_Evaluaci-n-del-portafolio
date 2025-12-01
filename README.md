@@ -1,3 +1,6 @@
+# 👩‍💻 Teoría Django
+En las carpetas Ejercio 1 y Ejercicio 2 están la información sobre características fundamentales del framework Django y principales características
+
 # 🛒 Proyecto Django – Gestión de Productos con Autenticación y Permisos
 
 Este proyecto es una aplicación web construida con **Django** para gestionar productos. Incluye visualización, registro (con permisos), autenticación de usuarios, y un panel administrativo. La interfaz utiliza **Bootstrap** y un `base.html` con un navbar reutilizable.
